@@ -1,4 +1,4 @@
-# strhosttools-com
+# STR Host Tools
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,105 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-strhosttools-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://strhosttools.com/
+STR Host Tools provides free fee calculators and tools for Airbnb and Vrbo short-term rental hosts. The platform offers calculators for platform fees, price matching, lead logging, claim clock, chore checking, as well as prompts and guides. All tools run directly in the browser without login, storing no user data, and are intended to help hosts maintain their take‑home earnings. The site emphasizes no tracking cookies and no financial advice, encouraging users to verify platform rules themselves.
+
+**Areas:** Short-term rentals · Tools · Calculators · Airbnb · Vrbo
+
+## STR Host Tools on APIs.io
+
+Everything profiled for STR Host Tools is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/strhosttools-com/](https://apis.io/providers/strhosttools-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [STR Host Tools Airbnb Host Only API](https://apis.io/apis/strhosttools-com/strhosttools-com-airbnb-host-only-api/) — The Airbnb Host Only API from STR Host Tools — 1 operation(s) for airbnb host only.
+- [STR Host Tools Checkout Check API](https://apis.io/apis/strhosttools-com/strhosttools-com-checkout-check-api/) — The Checkout Check API from STR Host Tools — 1 operation(s) for checkout check.
+- [STR Host Tools Claim Deadlines API](https://apis.io/apis/strhosttools-com/strhosttools-com-claim-deadlines-api/) — The Claim Deadlines API from STR Host Tools — 1 operation(s) for claim deadlines.
+- [STR Host Tools Lead Window API](https://apis.io/apis/strhosttools-com/strhosttools-com-lead-window-api/) — The Lead Window API from STR Host Tools — 1 operation(s) for lead window.
+- [STR Host Tools Price Match API](https://apis.io/apis/strhosttools-com/strhosttools-com-price-match-api/) — The Price Match API from STR Host Tools — 1 operation(s) for price match.
+- [STR Host Tools Vrbo Reprice API](https://apis.io/apis/strhosttools-com/strhosttools-com-vrbo-reprice-api/) — The Vrbo Reprice API from STR Host Tools — 1 operation(s) for vrbo reprice.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [STR Host Tools Agentic Access](https://apis.io/agentic-access/strhosttools-com/strhosttools-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [STR Host Tools API Rules](https://apis.io/rules/strhosttools-com/strhosttools-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [STR Host Tools Domain Security](https://apis.io/security/strhosttools-com/strhosttools-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://strhosttools.com/)
+- [Documentation](https://strhosttools.com/guides/)
+- [API reference](https://strhosttools.com/llms.txt)
+
+## API Evangelist rating
+
+**Kin Score 25.9** — emerging · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 61.7 |
+| Contract quality | 40.4 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 0.0 |
+
+**Agent readiness 28.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/strhosttools-com/](https://apis.io/providers/strhosttools-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for STR Host Tools: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/strhosttools-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
